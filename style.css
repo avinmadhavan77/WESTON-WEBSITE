@@ -1,0 +1,222 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu{
+    display: flex; 
+    justify-content: center;  
+    gap: 720px;
+    padding-top: 5px;
+}
+.logo{
+    width: 60px;
+    height: 60px;
+}
+.hm{
+    display: flex;
+    gap: 60px;
+    list-style-type: none;
+    margin-right: 70px;
+    /* menu end*/
+}
+ /* weston brown */
+.wes{
+    background-color: #c6a273;
+    display: flex;
+    justify-content: space-between;
+}
+.bu{
+    width: 100px;
+    height: 30px;
+    align-items: center;
+    margin-right: 30px;
+    margin-top: 30px;
+    border-radius: 5px;
+    background-color: #ffff;
+    color: #c6a273;
+    border-color: #c6a273;
+}
+.w{
+    margin-left: 30px;
+    color: #ffff;
+     /* weston brown end */
+}
+ /* welcome to weston */
+.home{
+    display: flex;
+    gap: 100px;
+}
+.ho{
+    width: 400px;
+    margin-left: 200px;
+    margin-top: 100px;
+     border-radius: 5px;
+}
+.welcome{
+     padding-top: 120px;
+}
+.to{
+    color: #c6a273;
+     /* welcome to weston end */
+}
+ /* about */
+.ab{
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.e{
+    
+}
+.su{
+    width: 400px;
+    margin-right: 30px;
+    margin-top: 40px;
+    border-radius: 5px;
+}
+.about{
+    display: flex;
+    margin-top: 120px;
+    justify-content: center;
+    gap: 100px;
+}
+.us{
+    margin-top: 100px;
+    margin-left: 200px;
+     /* about end */
+}
+.or{
+     /* order */
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.order{
+    display: flex;
+    margin-top: 80px;
+
+}
+.how{
+    color: #c6a273;
+}
+.by{
+     width: 400px;
+    margin-left: 200px;
+    margin-top: 100px;
+     border-radius: 5px;
+}
+.buy{
+    margin-top: 120px;
+    margin-left: 200px;
+     /* order end */
+}
+ /* products line one */
+.pr{
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.list{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 80px;
+}
+.pr-list{
+    background-color: whitesmoke;
+    width: 150px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+    /* products line one end */
+}
+/* products line two */
+.one{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 80px;
+}
+.pr-list-one{
+    background-color: whitesmoke;
+    width: 150px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.pr-one{
+    width: 150px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+    background-color: whitesmoke;
+    /* products line two end */
+}
+/* products line tree */
+.flex-one{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 80px;
+}
+.pr-two{
+    width: 150px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+    background-color: whitesmoke;
+    /* products line tree end */
+}
+/* products line four */
+.flex-two{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    margin-bottom: 100px;
+    gap: 80px;
+}
+#height{
+     width: 150px;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 75px;
+    background-color: whitesmoke;
+}
+.footer{
+    background-color: #c6a273;
+}
+.pp{
+    display: flex;
+    justify-content: center;
+    color: #ffff;
+    padding-top: 20px;
+}
+.p{
+     display: flex;
+    justify-content: center;
+    color: #ffff;
+    padding-top: 200px;
+}
